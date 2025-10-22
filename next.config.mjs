@@ -2,13 +2,13 @@
 const nextConfig = {
   output: "export",
   trailingSlash: true,
-  basePath: "/portfolio", // For GitHub Pages deployment
+  basePath: "/portfolio",
   images: {
     unoptimized: true,
   },
   typescript: {
     ignoreBuildErrors: true,
   },
-};
+}
 
 export default nextConfig;
