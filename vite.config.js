@@ -4,7 +4,7 @@ import { defineConfig } from "vite";
 // https://vitejs.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: "/my-portfolio/",
+  base: "/portfolio/",
   build: {
     outDir: "dist",
     assetsDir: "assets",

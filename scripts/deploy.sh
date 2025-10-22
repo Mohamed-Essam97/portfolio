@@ -21,6 +21,6 @@ git add -A
 git commit -m 'deploy'
 
 # if you are deploying to https://<USERNAME>.github.io/<REPO>
-git push -f git@github.com:yourusername/my-portfolio.git main:gh-pages
+git push -f git@github.com:Mohamed-Essam97/portfolio.git main:gh-pages
 
 cd -
